@@ -1,1 +1,1 @@
-Welcome to the Api wiki!
+Welcome to the FlipAR Api wiki!
